@@ -1,9 +1,9 @@
 export const site = {
-  name: 'Lulwa',
-  legalName: 'Lulwa Fine Jewellery LLC',
+  name: 'Shree Radhe Krishna Gems and Jewels',
+  legalName: 'Shree Radhe Krishna Gems and Jewels LLC',
   tagline: 'Fine jewellery and private watches, made in Dubai',
   description:
-    'Lulwa is a small jewellery house on Al Wasl Road, Dubai. Every piece is drawn, set and finished by hand in our own workshop, and every watch is assembled for us by an independent maker in the Jura.',
+    'Shree Radhe Krishna Gems and Jewels is a small jewellery house on Al Wasl Road, Dubai. Every piece is drawn, set and finished by hand in our own workshop, and every watch is assembled for us by an independent maker in the Jura.',
   founded: 2011,
 }
 
@@ -159,7 +159,7 @@ export const pieces: Piece[] = [
     isNew: true,
     image: '/images/product-nakhl-necklace.png',
     description:
-      'Palm-frond links, each cut and veined by hand, joined so they lie flat at the collarbone. The clasp is hand-engraved with the Lulwa mark.',
+      'Palm-frond links, each cut and veined by hand, joined so they lie flat at the collarbone. The clasp is hand-engraved with the Shree Radhe Krishna Gems and Jewels mark.',
     specs: [
       { label: 'Metal', value: '18k yellow gold, hallmarked in Dubai' },
       { label: 'Length', value: '42 cm, adjustable to 45 cm' },

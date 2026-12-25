@@ -7,7 +7,7 @@ import { categories, collections, pieces, type Category } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'The collections',
   description:
-    'Every Lulwa piece — pearl, diamond and 18k gold jewellery from our workshop on Al Wasl Road, and independent watches made in series of thirty.',
+    'Every Shree Radhe Krishna Gems and Jewels piece — pearl, diamond and 18k gold jewellery from our workshop on Al Wasl Road, and independent watches made in series of thirty.',
 }
 
 export default async function CollectionsPage({

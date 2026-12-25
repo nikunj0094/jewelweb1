@@ -32,11 +32,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Lulwa — Fine jewellery and private watches, Dubai',
-    template: '%s — Lulwa',
+    default: 'Shree Radhe Krishna Gems and Jewels — Fine jewellery and private watches, Dubai',
+    template: '%s — Shree Radhe Krishna Gems and Jewels',
   },
   description:
-    'Lulwa is a small jewellery house on Al Wasl Road, Dubai. Pearls, diamonds and 18k gold drawn, set and finished by hand in our own workshop since 2011.',
+    'Shree Radhe Krishna Gems and Jewels is a small jewellery house on Al Wasl Road, Dubai. Pearls, diamonds and 18k gold drawn, set and finished by hand in our own workshop since 2011.',
   keywords: [
     'fine jewellery Dubai',
     'handmade gold jewellery',
@@ -47,15 +47,15 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: 'website',
-    siteName: 'Lulwa',
-    title: 'Lulwa — Fine jewellery and private watches, Dubai',
+    siteName: 'Shree Radhe Krishna Gems and Jewels',
+    title: 'Shree Radhe Krishna Gems and Jewels — Fine jewellery and private watches, Dubai',
     description:
       'Pearls, diamonds and 18k gold drawn, set and finished by hand on Al Wasl Road, Dubai — and watches assembled for us in the Jura.',
     images: [{ url: '/images/hero.png', width: 864, height: 1152, alt: 'A freshwater pearl pendant on an 18k gold chain' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Lulwa — Fine jewellery and private watches, Dubai',
+    title: 'Shree Radhe Krishna Gems and Jewels — Fine jewellery and private watches, Dubai',
     description: 'Hand-made jewellery and private watches from a small house on Al Wasl Road, Dubai.',
     images: ['/images/hero.png'],
   },

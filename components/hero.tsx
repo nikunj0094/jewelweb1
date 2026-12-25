@@ -1,11 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import type { CSSProperties } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { BookingButton } from '@/components/booking/booking-button'
 import { actionStyles } from '@/components/ui/action'
-
-const letters = 'Lulwa'.split('')
 
 export function Hero() {
   return (
@@ -21,14 +18,10 @@ export function Hero() {
         </div>
 
         <h1
-          aria-label="Lulwa"
-          className="mt-8 flex select-none justify-center overflow-hidden pl-[0.15em] font-serif text-[clamp(3.3rem,15vw,13.5rem)] font-light uppercase leading-[0.86] tracking-[0.15em] md:mt-12"
+          aria-label="Shree Radhe Krishna Gems and Jewels"
+          className="mt-8 text-center font-serif text-[5rem] font-light uppercase leading-[0.88] tracking-[0.08em] text-balance md:mt-12"
         >
-          {letters.map((letter, index) => (
-            <span key={index} aria-hidden className="hero-letter" style={{ '--i': index } as CSSProperties}>
-              {letter}
-            </span>
-          ))}
+          <span className="block">Shree Radhe Krishna Gems and Jewels</span>
         </h1>
 
         <div className="mt-10 grid gap-8 pb-14 md:mt-14 md:grid-cols-12 md:items-end md:gap-10 md:pb-20">

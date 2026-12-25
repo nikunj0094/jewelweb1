@@ -92,10 +92,10 @@ export function SiteHeader() {
 
         <Link
           href="/"
-          aria-label="Lulwa — home"
-          className="justify-self-start font-serif text-[1.15rem] uppercase leading-none tracking-[0.34em] md:justify-self-center"
+          aria-label="Shree Radhe Krishna Gems and Jewels — home"
+          className="justify-self-start font-serif text-[clamp(0.72rem,1.15vw,1.05rem)] uppercase leading-none tracking-[0.16em] md:justify-self-center"
         >
-          <span className="pl-[0.34em]">Lulwa</span>
+          <span className="pl-[0.16em]">Shree Radhe Krishna Gems and Jewels</span>
         </Link>
 
         <div className="flex items-center justify-end gap-2 md:gap-4">

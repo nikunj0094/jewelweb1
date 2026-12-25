@@ -19,7 +19,9 @@ export function SiteFooter() {
         <div className="grid gap-10 border-b border-paper/15 py-16 md:grid-cols-12 md:items-end md:py-20">
           <div className="md:col-span-6">
             <p className="font-serif text-[1.7rem] uppercase leading-none tracking-[0.34em]">
-              <span className="pl-[0.34em]">Lulwa</span>
+              <span className="block max-w-[12ch] font-serif text-[1.35rem] uppercase leading-tight tracking-[0.14em]">
+                Shree Radhe Krishna Gems and Jewels
+              </span>
             </p>
             <p className="mt-6 max-w-md text-[15px] leading-relaxed text-paper/65">
               Fine jewellery and private watches, drawn and made by hand in Dubai since 2011.
@@ -90,7 +92,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <a
-                  href={whatsappLink('Hello Lulwa, I have a question about a piece.')}
+                  href={whatsappLink('Hello Shree Radhe Krishna Gems and Jewels, I have a question about a piece.')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-paper/75 transition-colors hover:text-paper"

@@ -16,7 +16,7 @@ type PieceDialogProps = {
 export function PieceDialog({ piece, open, onOpenChange }: PieceDialogProps) {
   const { openBooking } = useBooking()
   const collection = getCollection(piece.collection)
-  const message = `Hello Lulwa, I would like to ask about the ${piece.name} (${piece.material}, ${formatAed(piece.price)}).`
+  const message = `Hello Shree Radhe Krishna Gems and Jewels, I would like to ask about the ${piece.name} (${piece.material}, ${formatAed(piece.price)}).`
   const subject = `Enquiry — ${piece.name}`
 
   return (

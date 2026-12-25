@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: `The ${collection.name} collection`,
     description: collection.description,
     openGraph: {
-      title: `The ${collection.name} collection — Lulwa`,
+      title: `The ${collection.name} collection — Shree Radhe Krishna Gems and Jewels`,
       description: collection.tagline,
       images: [{ url: collection.image }],
     },

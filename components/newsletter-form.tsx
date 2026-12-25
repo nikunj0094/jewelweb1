@@ -17,7 +17,7 @@ export function NewsletterForm() {
       setStatus('error')
       return
     }
-    const body = `Please add ${value} to the list for letters from the Lulwa workshop.`
+    const body = `Please add ${value} to the list for letters from the Shree Radhe Krishna Gems and Jewels workshop.`
     window.location.href = mailtoLink('Letters from the workshop — subscribe', body)
     setStatus('sent')
   }

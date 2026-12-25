@@ -40,7 +40,7 @@ export function BookingDialog({ open, onOpenChange, piece }: BookingDialogProps)
 
   function buildMessage() {
     const lines = [
-      'Hello Lulwa, I would like to book a private viewing.',
+      'Hello Shree Radhe Krishna Gems and Jewels, I would like to book a private viewing.',
       '',
       `Name: ${form.name.trim()}`,
       `Phone: ${form.phone.trim()}`,
