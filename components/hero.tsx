@@ -6,7 +6,7 @@ import { actionStyles } from '@/components/ui/action'
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden pt-[68px] md:pt-20">
+    <section className="relative overflow-hidden pt-[100px] md:pt-[112px]">
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
         <div className="flex items-baseline justify-between gap-4 border-b border-line pb-4 pt-6 md:pt-8">
           <p className="eyebrow text-ink-soft">
@@ -19,7 +19,7 @@ export function Hero() {
 
         <h1
           aria-label="Shree Radhe Krishna Gems and Jewels"
-          className="mt-8 text-center font-serif text-[5rem] font-light uppercase leading-[0.88] tracking-[0.08em] text-balance md:mt-12"
+          className="hero-title mt-8 text-center font-serif text-[clamp(2.7rem,8vw,5.25rem)] font-light uppercase leading-[0.88] tracking-[0.08em] text-balance md:mt-12"
         >
           <span className="block">Shree Radhe Krishna Gems and Jewels</span>
         </h1>

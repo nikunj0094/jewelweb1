@@ -5,6 +5,8 @@ import './globals.css'
 import { BookingProvider } from '@/components/booking/booking-provider'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
+import { SiteLoader } from '@/components/site-loader'
+import { MarqueeStrip } from '@/components/marquee-strip'
 
 const display = Fraunces({
   subsets: ['latin'],
@@ -86,6 +88,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="min-h-svh bg-background text-foreground">
+        <SiteLoader />
+        <MarqueeStrip />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-ink focus:px-5 focus:py-3 focus:text-xs focus:uppercase focus:tracking-[0.2em] focus:text-paper"

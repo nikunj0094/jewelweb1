@@ -70,7 +70,7 @@ export function SiteHeader() {
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-500',
+        'fixed inset-x-0 top-8 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-500',
         scrolled || menuOpen
           ? 'border-line bg-background/90 backdrop-blur-md'
           : 'border-transparent bg-background/0',
